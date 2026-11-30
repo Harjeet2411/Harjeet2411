@@ -126,12 +126,8 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 - Built cert-watch, the sixth weekly tool: checks TLS certificate expiry for a list of hosts, flags refused certificates, weak ciphers and servers that still accept TLS 1.0 or 1.1, and exits non-zero so CI can fail before a certificate lapses. It is now published as [cert-watch](https://github.com/Harjeet2411/cert-watch).
 - EaseMySSH, the tray app for SSH sessions, is now a native Windows exe written in C# instead of a PowerShell script, so it runs where PowerShell is blocked. Its server list is a plain text file, and its parser and netstat reader have tests.
 
-**Week of 16 Nov 2026**
-- Built tf-drift-report, the fifth weekly tool: turns `terraform show -json` plan output into a short drift report (text or a Markdown pull request comment), lists what will be destroyed or replaced with databases and buckets first, never prints sensitive values and can fail CI on drift or destroys. It is now published as [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report).
-- The algorithm visualizer's interactive canvas now redraws when its edges change, and three unused dependencies (zod, react-query, hookform resolvers) were removed. EaseMySSH shows an error instead of failing silently when Edit servers, Reload or Logs cannot run, and its CI workflow pins its actions to commit SHAs.
-- The algorithm visualizer lost over 1,300 lines of unused components, got `typecheck` and `lint` scripts, and its learning roadmap no longer rebuilds its static algorithm lists on every render. EaseMySSH now disposes the graphics objects behind its tray icons and shares one tooltip across rows instead of making one per row on every reload.
-- The algorithm visualizer's graph canvas now redraws when its size changes, and its algorithm runner resets on a stable dependency list instead of an incomplete one.
-- The algorithm visualizer's graph pages now number their exploration steps from the latest list, so a stale render can no longer repeat a step number.
+**Week of 30 Nov 2026**
+- Built log2metrics, the seventh weekly tool: a small Prometheus exporter that turns regex matches in log files into counters, follows rotated files, and caps label cardinality so a noisy log cannot flood Prometheus. It will be published once its repository exists.
 
 <!-- ACTIVITY:END -->
 
