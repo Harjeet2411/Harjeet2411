@@ -52,6 +52,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 | [harjeetjl-portfolio](https://github.com/Harjeet2411/harjeetjl-portfolio) | My interactive 3D portfolio, [live on GitHub Pages](https://harjeet2411.github.io/harjeetjl-portfolio/) |
 | [gha-pinner](https://github.com/Harjeet2411/gha-pinner) | Pins GitHub Actions to commit SHAs and fails CI when one is left on a movable tag |
 | [cert-watch](https://github.com/Harjeet2411/cert-watch) | Checks TLS certificate expiry, weak ciphers and old TLS versions for a list of hosts and exits non-zero so CI can fail before a certificate lapses |
+| [log2metrics](https://github.com/Harjeet2411/log2metrics) | Prometheus exporter that turns regex matches in log files into counters, with a cap on label cardinality |
 | [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report) | Turns `terraform show -json` plan output into a short drift report, with destroys and replaces listed first and sensitive values never printed |
 | [k8s-cost-peek](https://github.com/Harjeet2411/k8s-cost-peek) | Prices Kubernetes CPU and memory requests per namespace or team from `kubectl` output, with a CI budget check |
 | [dockerfile-doctor](https://github.com/Harjeet2411/dockerfile-doctor) | Dockerfile security and image-size linter with fix suggestions and SARIF output |
@@ -127,14 +128,14 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 - EaseMySSH, the tray app for SSH sessions, is now a native Windows exe written in C# instead of a PowerShell script, so it runs where PowerShell is blocked. Its server list is a plain text file, and its parser and netstat reader have tests.
 
 **Week of 30 Nov 2026**
-- Built log2metrics, the seventh weekly tool: a small Prometheus exporter that turns regex matches in log files into counters, follows rotated files, and caps label cardinality so a noisy log cannot flood Prometheus. It will be published once its repository exists.
+- Built log2metrics, the seventh weekly tool: a small Prometheus exporter that turns regex matches in log files into counters, follows rotated files, and caps label cardinality so a noisy log cannot flood Prometheus. It is now published as [log2metrics](https://github.com/Harjeet2411/log2metrics).
 
 <!-- ACTIVITY:END -->
 
 ### Weekly build
 
 <!-- WEEKLY:START -->
-Every week I build a small open-source DevSecOps tool. Shipped so far: [waflens](https://github.com/Harjeet2411/waflens) (WAF audit-log analyzer that flags likely false positives), [dockerfile-doctor](https://github.com/Harjeet2411/dockerfile-doctor) (Dockerfile security and image-size linter), [k8s-cost-peek](https://github.com/Harjeet2411/k8s-cost-peek) (Kubernetes request costs per namespace or team) and [gha-pinner](https://github.com/Harjeet2411/gha-pinner) (pins GitHub Actions to commit SHAs) [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report) (Terraform plan drift summary) and [cert-watch](https://github.com/Harjeet2411/cert-watch) (TLS certificate expiry checks).
+Every week I build a small open-source DevSecOps tool. Shipped so far: [waflens](https://github.com/Harjeet2411/waflens) (WAF audit-log analyzer that flags likely false positives), [dockerfile-doctor](https://github.com/Harjeet2411/dockerfile-doctor) (Dockerfile security and image-size linter), [k8s-cost-peek](https://github.com/Harjeet2411/k8s-cost-peek) (Kubernetes request costs per namespace or team) and [gha-pinner](https://github.com/Harjeet2411/gha-pinner) (pins GitHub Actions to commit SHAs) [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report) (Terraform plan drift summary) [cert-watch](https://github.com/Harjeet2411/cert-watch) (TLS certificate expiry checks) and [log2metrics](https://github.com/Harjeet2411/log2metrics) (log lines to Prometheus counters).
 <!-- WEEKLY:END -->
 
 ---
