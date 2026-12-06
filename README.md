@@ -13,7 +13,7 @@
 Cloud Engineer at **KFin Technologies**, working on DevOps and CloudOps for a regulated
 financial-services platform on AWS. I turn manual release and provisioning work into
 self-service automation: Jenkins pipelines, dynamic Terraform, containers on ECS and EKS,
-and the internal tools that keep them healthy. I'm also on the 24/7 production support team.
+and the internal tools that keep them healthy. I led vulnerability patching across the AWS estate (2,500+ CVEs, Windows and Ubuntu), and I'm on the 24/7 production support team.
 
 ## Impact
 
@@ -33,6 +33,13 @@ Every application gets its own Jenkins pipeline wired to Gitea: tests on every p
 images built and pushed, ECS task definitions and services updated, and the rollout watched
 until it is healthy. Infrastructure comes from Terraform modules parameterized from Jenkins,
 so teams create resources without touching YAML or `.tf` files.
+
+## Security and patching
+
+- Led the Windows and Ubuntu patching programs, remediating 2,500+ CVEs across the AWS environment.
+- Built central batch-patching tools for many instances across many AWS accounts. The Ubuntu tool reached a 98% success rate and patched 2,790+ servers.
+- Built Nginx certificate watch and patching tools (90% success rate) with central monitoring of expiring certificates and central updates across 700+ self-hosted Nginx instances. The open-source [cert-watch](https://github.com/Harjeet2411/cert-watch) applies the same idea to a list of hosts.
+- Added SAST and DAST stages to Jenkins pipelines so vulnerable builds never deploy.
 
 ## What I've built
 
