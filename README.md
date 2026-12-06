@@ -129,6 +129,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 
 **Week of 30 Nov 2026**
 - Built log2metrics, the seventh weekly tool: a small Prometheus exporter that turns regex matches in log files into counters, follows rotated files, and caps label cardinality so a noisy log cannot flood Prometheus. It is now published as [log2metrics](https://github.com/Harjeet2411/log2metrics).
+- Started turning 38 NextWork cloud and AI guides into code, one private repository per guide. The first three VPC guides are done as Terraform with tests for the subnet address plan. A public showcase repository with a visual write-up per project is next.
 
 <!-- ACTIVITY:END -->
 
