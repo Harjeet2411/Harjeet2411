@@ -130,9 +130,9 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 ### Recently
 
 <!-- ACTIVITY:START -->
-**Week of 23 Nov 2026**
-- Built cert-watch, the sixth weekly tool: checks TLS certificate expiry for a list of hosts, flags refused certificates, weak ciphers and servers that still accept TLS 1.0 or 1.1, and exits non-zero so CI can fail before a certificate lapses. It is now published as [cert-watch](https://github.com/Harjeet2411/cert-watch).
-- EaseMySSH, the tray app for SSH sessions, is now a native Windows exe written in C# instead of a PowerShell script, so it runs where PowerShell is blocked. Its server list is a plain text file, and its parser and netstat reader have tests.
+**Week of 7 Dec 2026**
+- Built algo-race, the eighth weekly tool: races sorting algorithms side by side in the terminal and ranks them by the comparisons and writes each one needs, with repeatable inputs including sorted, reversed and nearly sorted data. It will be published once its repository exists.
+- Updated the profile and resume with the vulnerability patching work: 2,500+ CVEs remediated, batch patching tools for Windows and Ubuntu, and Nginx certificate monitoring across 700+ instances.
 
 **Week of 30 Nov 2026**
 - Built log2metrics, the seventh weekly tool: a small Prometheus exporter that turns regex matches in log files into counters, follows rotated files, and caps label cardinality so a noisy log cannot flood Prometheus. It is now published as [log2metrics](https://github.com/Harjeet2411/log2metrics).
