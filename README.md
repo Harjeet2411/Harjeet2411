@@ -60,6 +60,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 | [gha-pinner](https://github.com/Harjeet2411/gha-pinner) | Pins GitHub Actions to commit SHAs and fails CI when one is left on a movable tag |
 | [cert-watch](https://github.com/Harjeet2411/cert-watch) | Checks TLS certificate expiry, weak ciphers and old TLS versions for a list of hosts and exits non-zero so CI can fail before a certificate lapses |
 | [log2metrics](https://github.com/Harjeet2411/log2metrics) | Prometheus exporter that turns regex matches in log files into counters, with a cap on label cardinality |
+| [algo-race](https://github.com/Harjeet2411/algo-race) | Races sorting algorithms side by side in the terminal and ranks them by comparisons and writes |
 | [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report) | Turns `terraform show -json` plan output into a short drift report, with destroys and replaces listed first and sensitive values never printed |
 | [k8s-cost-peek](https://github.com/Harjeet2411/k8s-cost-peek) | Prices Kubernetes CPU and memory requests per namespace or team from `kubectl` output, with a CI budget check |
 | [dockerfile-doctor](https://github.com/Harjeet2411/dockerfile-doctor) | Dockerfile security and image-size linter with fix suggestions and SARIF output |
@@ -131,7 +132,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 
 <!-- ACTIVITY:START -->
 **Week of 7 Dec 2026**
-- Built algo-race, the eighth weekly tool: races sorting algorithms side by side in the terminal and ranks them by the comparisons and writes each one needs, with repeatable inputs including sorted, reversed and nearly sorted data. It will be published once its repository exists.
+- Built algo-race, the eighth weekly tool: races sorting algorithms side by side in the terminal and ranks them by the comparisons and writes each one needs, with repeatable inputs including sorted, reversed and nearly sorted data. It is now published as [algo-race](https://github.com/Harjeet2411/algo-race).
 - Updated the profile and resume with the vulnerability patching work: 2,500+ CVEs remediated, batch patching tools for Windows and Ubuntu, and Nginx certificate monitoring across 700+ instances.
 - The first three NextWork VPC guides now have tests for the subnet address plan and security group rules, plus architecture diagrams drawn from the Terraform values.
 
@@ -144,7 +145,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 ### Weekly build
 
 <!-- WEEKLY:START -->
-Every week I build a small open-source DevSecOps tool. Shipped so far: [waflens](https://github.com/Harjeet2411/waflens) (WAF audit-log analyzer that flags likely false positives), [dockerfile-doctor](https://github.com/Harjeet2411/dockerfile-doctor) (Dockerfile security and image-size linter), [k8s-cost-peek](https://github.com/Harjeet2411/k8s-cost-peek) (Kubernetes request costs per namespace or team) and [gha-pinner](https://github.com/Harjeet2411/gha-pinner) (pins GitHub Actions to commit SHAs) [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report) (Terraform plan drift summary) [cert-watch](https://github.com/Harjeet2411/cert-watch) (TLS certificate expiry checks) and [log2metrics](https://github.com/Harjeet2411/log2metrics) (log lines to Prometheus counters).
+Every week I build a small open-source DevSecOps tool. Shipped so far: [waflens](https://github.com/Harjeet2411/waflens) (WAF audit-log analyzer that flags likely false positives), [dockerfile-doctor](https://github.com/Harjeet2411/dockerfile-doctor) (Dockerfile security and image-size linter), [k8s-cost-peek](https://github.com/Harjeet2411/k8s-cost-peek) (Kubernetes request costs per namespace or team) and [gha-pinner](https://github.com/Harjeet2411/gha-pinner) (pins GitHub Actions to commit SHAs) [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report) (Terraform plan drift summary) [cert-watch](https://github.com/Harjeet2411/cert-watch) (TLS certificate expiry checks) [log2metrics](https://github.com/Harjeet2411/log2metrics) (log lines to Prometheus counters) and [algo-race](https://github.com/Harjeet2411/algo-race) (sorting algorithm races).
 <!-- WEEKLY:END -->
 
 ---
