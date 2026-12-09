@@ -134,7 +134,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 **Week of 7 Dec 2026**
 - Built algo-race, the eighth weekly tool: races sorting algorithms side by side in the terminal and ranks them by the comparisons and writes each one needs, with repeatable inputs including sorted, reversed and nearly sorted data. It is now published as [algo-race](https://github.com/Harjeet2411/algo-race).
 - Updated the profile and resume with the vulnerability patching work: 2,500+ CVEs remediated, batch patching tools for Windows and Ubuntu, and Nginx certificate monitoring across 700+ instances.
-- The first three NextWork VPC guides now have tests for the subnet address plan and security group rules, plus architecture diagrams drawn from the Terraform values.
+- Six NextWork VPC guides are now Terraform projects (VPC build, private subnet, launch resources, traffic flow, peering, connectivity test). Five have tests for the address plan, routes and security group and network ACL rules, and architecture diagrams drawn from the Terraform values.
 
 **Week of 30 Nov 2026**
 - Built log2metrics, the seventh weekly tool: a small Prometheus exporter that turns regex matches in log files into counters, follows rotated files, and caps label cardinality so a noisy log cannot flood Prometheus. It is now published as [log2metrics](https://github.com/Harjeet2411/log2metrics).
