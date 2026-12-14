@@ -131,14 +131,13 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 ### Recently
 
 <!-- ACTIVITY:START -->
+**Week of 14 Dec 2026**
+- Three more NextWork AWS guides turned into Terraform projects: VPC flow logs to CloudWatch, S3 reached from a VPC with a least-privilege instance role, and an S3 gateway endpoint with a bucket policy that only accepts requests through it. The S3 and endpoint projects have tests and diagrams, and run in GitHub Actions.
+
 **Week of 7 Dec 2026**
 - Built algo-race, the eighth weekly tool: races sorting algorithms side by side in the terminal and ranks them by the comparisons and writes each one needs, with repeatable inputs including sorted, reversed and nearly sorted data. It is now published as [algo-race](https://github.com/Harjeet2411/algo-race).
 - Updated the profile and resume with the vulnerability patching work: 2,500+ CVEs remediated, batch patching tools for Windows and Ubuntu, and Nginx certificate monitoring across 700+ instances.
 - Six NextWork VPC guides are now Terraform projects (VPC build, private subnet, launch resources, traffic flow, peering, connectivity test). All six have tests for the address plan, routes and security group and network ACL rules, and architecture diagrams drawn from the Terraform values. All six also run their tests in GitHub Actions.
-
-**Week of 30 Nov 2026**
-- Built log2metrics, the seventh weekly tool: a small Prometheus exporter that turns regex matches in log files into counters, follows rotated files, and caps label cardinality so a noisy log cannot flood Prometheus. It is now published as [log2metrics](https://github.com/Harjeet2411/log2metrics).
-- Started turning 38 NextWork cloud and AI guides into code, one private repository per guide. The first three VPC guides are done as Terraform with tests for the subnet address plan. A public showcase repository with a visual write-up per project is next.
 
 <!-- ACTIVITY:END -->
 
