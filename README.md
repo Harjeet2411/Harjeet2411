@@ -133,6 +133,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 <!-- ACTIVITY:START -->
 **Week of 14 Dec 2026**
 - Three more NextWork AWS guides turned into Terraform projects: VPC flow logs to CloudWatch, S3 reached from a VPC with a least-privilege instance role, and an S3 gateway endpoint with a bucket policy that only accepts requests through it. All three have tests and architecture diagrams drawn from the Terraform values, and run in GitHub Actions.
+- Three more guides turned into Terraform projects with tests, diagrams and CI: an Aurora MySQL database reached from EC2 through private subnets, a Flask web app on EC2 that reads its database password from Secrets Manager, and a DynamoDB table with a tested CSV loader.
 
 **Week of 7 Dec 2026**
 - Built algo-race, the eighth weekly tool: races sorting algorithms side by side in the terminal and ranks them by the comparisons and writes each one needs, with repeatable inputs including sorted, reversed and nearly sorted data. It is now published as [algo-race](https://github.com/Harjeet2411/algo-race).
