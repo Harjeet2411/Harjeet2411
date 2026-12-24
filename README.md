@@ -61,6 +61,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 | [cert-watch](https://github.com/Harjeet2411/cert-watch) | Checks TLS certificate expiry, weak ciphers and old TLS versions for a list of hosts and exits non-zero so CI can fail before a certificate lapses |
 | [log2metrics](https://github.com/Harjeet2411/log2metrics) | Prometheus exporter that turns regex matches in log files into counters, with a cap on label cardinality |
 | [algo-race](https://github.com/Harjeet2411/algo-race) | Races sorting algorithms side by side in the terminal and ranks them by comparisons and writes |
+| [iam-policy-lint](https://github.com/Harjeet2411/iam-policy-lint) | Lints AWS IAM policy JSON for wildcard admin, unrestricted PassRole, privilege escalation and public principals, with a safer rewrite for each, and exits non-zero for CI |
 | [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report) | Turns `terraform show -json` plan output into a short drift report, with destroys and replaces listed first and sensitive values never printed |
 | [k8s-cost-peek](https://github.com/Harjeet2411/k8s-cost-peek) | Prices Kubernetes CPU and memory requests per namespace or team from `kubectl` output, with a CI budget check |
 | [dockerfile-doctor](https://github.com/Harjeet2411/dockerfile-doctor) | Dockerfile security and image-size linter with fix suggestions and SARIF output |
@@ -131,21 +132,18 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 ### Recently
 
 <!-- ACTIVITY:START -->
+**Week of 21 Dec 2026**
+- Built iam-policy-lint, the tenth weekly tool: lints AWS IAM policy JSON for wildcard admin access, unrestricted iam:PassRole, privilege-escalation actions and public principals, prints a safer rewrite for each finding and exits non-zero for CI. It is published as [iam-policy-lint](https://github.com/Harjeet2411/iam-policy-lint).
+
 **Week of 14 Dec 2026**
 - Three more NextWork AWS guides turned into Terraform projects: VPC flow logs to CloudWatch, S3 reached from a VPC with a least-privilege instance role, and an S3 gateway endpoint with a bucket policy that only accepts requests through it. All three have tests and architecture diagrams drawn from the Terraform values, and run in GitHub Actions.
 - Three more guides turned into Terraform projects with tests, diagrams and CI: an Aurora MySQL database reached from EC2 through private subnets, a Flask web app on EC2 that reads its database password from Secrets Manager, and a DynamoDB table with a tested CSV loader.
-
-**Week of 7 Dec 2026**
-- Built algo-race, the eighth weekly tool: races sorting algorithms side by side in the terminal and ranks them by the comparisons and writes each one needs, with repeatable inputs including sorted, reversed and nearly sorted data. It is now published as [algo-race](https://github.com/Harjeet2411/algo-race).
-- Updated the profile and resume with the vulnerability patching work: 2,500+ CVEs remediated, batch patching tools for Windows and Ubuntu, and Nginx certificate monitoring across 700+ instances.
-- Six NextWork VPC guides are now Terraform projects (VPC build, private subnet, launch resources, traffic flow, peering, connectivity test). All six have tests for the address plan, routes and security group and network ACL rules, and architecture diagrams drawn from the Terraform values. All six also run their tests in GitHub Actions.
-
 <!-- ACTIVITY:END -->
 
 ### Weekly build
 
 <!-- WEEKLY:START -->
-Every week I build a small open-source DevSecOps tool. Shipped so far: [waflens](https://github.com/Harjeet2411/waflens) (WAF audit-log analyzer that flags likely false positives), [dockerfile-doctor](https://github.com/Harjeet2411/dockerfile-doctor) (Dockerfile security and image-size linter), [k8s-cost-peek](https://github.com/Harjeet2411/k8s-cost-peek) (Kubernetes request costs per namespace or team) and [gha-pinner](https://github.com/Harjeet2411/gha-pinner) (pins GitHub Actions to commit SHAs) [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report) (Terraform plan drift summary) [cert-watch](https://github.com/Harjeet2411/cert-watch) (TLS certificate expiry checks) [log2metrics](https://github.com/Harjeet2411/log2metrics) (log lines to Prometheus counters) and [algo-race](https://github.com/Harjeet2411/algo-race) (sorting algorithm races).
+Every week I build a small open-source DevSecOps tool. Shipped so far: [waflens](https://github.com/Harjeet2411/waflens) (WAF audit-log analyzer that flags likely false positives), [dockerfile-doctor](https://github.com/Harjeet2411/dockerfile-doctor) (Dockerfile security and image-size linter), [k8s-cost-peek](https://github.com/Harjeet2411/k8s-cost-peek) (Kubernetes request costs per namespace or team) and [gha-pinner](https://github.com/Harjeet2411/gha-pinner) (pins GitHub Actions to commit SHAs) [tf-drift-report](https://github.com/Harjeet2411/tf-drift-report) (Terraform plan drift summary) [cert-watch](https://github.com/Harjeet2411/cert-watch) (TLS certificate expiry checks) [log2metrics](https://github.com/Harjeet2411/log2metrics) (log lines to Prometheus counters) [algo-race](https://github.com/Harjeet2411/algo-race) (sorting algorithm races) and [iam-policy-lint](https://github.com/Harjeet2411/iam-policy-lint) (IAM policy risk linter).
 <!-- WEEKLY:END -->
 
 ---
