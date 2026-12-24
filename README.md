@@ -133,7 +133,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 
 <!-- ACTIVITY:START -->
 **Week of 21 Dec 2026**
-- Built iam-policy-lint, the tenth weekly tool: lints AWS IAM policy JSON for wildcard admin access, unrestricted iam:PassRole, privilege-escalation actions and public principals, prints a safer rewrite for each finding and exits non-zero for CI. It is published as [iam-policy-lint](https://github.com/Harjeet2411/iam-policy-lint).
+- Built iam-policy-lint, the ninth weekly tool: lints AWS IAM policy JSON for wildcard admin access, unrestricted iam:PassRole, privilege-escalation actions and public principals, prints a safer rewrite for each finding and exits non-zero for CI. It is published as [iam-policy-lint](https://github.com/Harjeet2411/iam-policy-lint).
 
 **Week of 14 Dec 2026**
 - Three more NextWork AWS guides turned into Terraform projects: VPC flow logs to CloudWatch, S3 reached from a VPC with a least-privilege instance role, and an S3 gateway endpoint with a bucket policy that only accepts requests through it. All three have tests and architecture diagrams drawn from the Terraform values, and run in GitHub Actions.
