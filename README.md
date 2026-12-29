@@ -135,6 +135,7 @@ Both are internal tools at KFin, so the code isn't public. Open source work:
 <!-- ACTIVITY:START -->
 **Week of 28 Dec 2026**
 - Built oidc-trust-check, the tenth weekly tool: audits AWS IAM role trust policies for GitHub Actions OIDC mistakes such as no sub condition, so any repository could assume the role, or wildcard repos and branches, and exits non-zero for CI. It is published as [oidc-trust-check](https://github.com/Harjeet2411/oidc-trust-check).
+- Three more NextWork guides turned into Terraform projects with tests, diagrams and CI: querying DynamoDB through a score index, a read-only Lambda that fetches a student's records, and an HTTP API in front of that Lambda.
 
 **Week of 21 Dec 2026**
 - Built iam-policy-lint, the ninth weekly tool: lints AWS IAM policy JSON for wildcard admin access, unrestricted iam:PassRole, privilege-escalation actions and public principals, prints a safer rewrite for each finding and exits non-zero for CI. It is published as [iam-policy-lint](https://github.com/Harjeet2411/iam-policy-lint).
